@@ -1,66 +1,33 @@
-# CV Format Bangladesh — Easy CV BD | সিভি ফরম্যাট বাংলাদেশ
+# CV Format Bangladesh — সিভি ফরম্যাট ও Sample গাইড
 
-**Professional CV format Bangladesh guide and templates.** See the right CV format for BD jobs — Bangla and English — then build your CV online with Easy CV BD and download a PDF. Public demo and guide only; no source code, no copied site code.
+বাংলাদেশে সব চাকরির জন্য একই সিভি পাঠানো ঠিক নয়। Easy CV BD-এর এই গাইডে **CV format Bangladesh** অনুযায়ী কোন চাকরিতে কোন কাঠামো মানানসই — Fresher, সরকারি চাকরি, ব্যাংক, বাংলা জীবনবৃত্তান্ত ও ATS-friendly resume — তা নমুনা কাঠামোসহ বুঝিয়ে দেওয়া হয়েছে।
 
-**প্রফেশনাল সিভি ফরম্যাট বাংলাদেশ গাইড ও টেমপ্লেট।** BD চাকরির জন্য সঠিক সিভি ফরম্যাট দেখুন — বাংলা ও ইংরেজি — তারপর Easy CV BD দিয়ে অনলাইনে সিভি তৈরি করে PDF ডাউনলোড করুন। শুধু পাবলিক ডেমো ও গাইড; কোনো সোর্স কোড বা কপি করা কোড নেই।
+👉 **[CV format ও sample দেখুন](https://easycvbd.com/cv-format-bangladesh)**
 
-## Live page / লাইভ পেজ
+## কোন চাকরির জন্য কোন format
 
-👉 **See it now / এখনই দেখুন: https://easycvbd.com/cv-format-bangladesh**
+- **Modern Resume** — বেসরকারি, কর্পোরেট, NGO ও অভিজ্ঞ প্রার্থীদের জন্য সংক্ষিপ্ত, দক্ষতা-কেন্দ্রিক কাঠামো
+- **Normal CV** — সরকারি ও প্রাতিষ্ঠানিক চাকরিতে শিক্ষার টেবিল ও বিস্তারিত ব্যক্তিগত তথ্যসহ জীবনবৃত্তান্ত
+- **বাংলা সিভি** — বাংলা বিজ্ঞপ্তি বা স্থানীয় প্রতিষ্ঠানে পরিষ্কার বাংলা ফরম্যাট
+- **Smart CV** — আধুনিক template-এ ধাপে ধাপে তথ্য বসিয়ে সাজানো কাঠামো
+- **ATS-friendly CV** — online আবেদনে পরিষ্কার heading ও বিজ্ঞপ্তির keyword মিলিয়ে তৈরি
 
-Main website / মূল ওয়েবসাইট: https://easycvbd.com/
+## একটি ভালো সিভির কাঠামো
 
-## Features (English)
+নাম ও পেশাগত পরিচয়, সক্রিয় মোবাইল ও পেশাদার ইমেইল দিয়ে শুরু করে **Career Objective** (২–৩ লাইন), তারপর Education টেবিলে ডিগ্রি-প্রতিষ্ঠান-বোর্ড/বিশ্ববিদ্যালয়-সাল-ফলাফল, Skills, Work Experience, Training ও প্রয়োজনে Reference — এই ক্রমই নিয়োগকর্তার চোখে সিভিকে গোছানো করে। Fresher হলে internship, project ও প্রশিক্ষণ আগে রাখুন; অভিজ্ঞতা না থাকলে সেটাই আপনার শক্তি।
 
-- Correct CV format for government and private jobs in Bangladesh
-- Bangla জীবন বৃত্তান্ত format and English CV format explained
-- What to include: photo, personal info, education, experience, skills, references
-- Fresher and experienced format guidance
-- Build the same format online and download PDF
-- Mobile-friendly reading
+## যেসব ভুল এড়াবেন
 
-## ফিচারসমূহ (বাংলা)
+ভুল মোবাইল নম্বর, সব চাকরিতে হুবহু একই সিভি, অতিরঞ্জিত অভিজ্ঞতা, বানান ভুল আর অপ্রয়োজনীয় তথ্যে সিভি লম্বা করা — পাঠানোর আগে এগুলো যাচাই করুন। ছবি, বিস্তারিত ব্যক্তিগত তথ্য ও reference শুধু বিজ্ঞপ্তিতে চাওয়া হলে বা অনুমতি নিয়ে যোগ করুন।
 
-- বাংলাদেশে সরকারি ও বেসরকারি চাকরির জন্য সঠিক সিভি ফরম্যাট
-- বাংলা জীবন বৃত্তান্ত ফরম্যাট ও ইংরেজি সিভি ফরম্যাটের ব্যাখ্যা
-- যা যা থাকবে: ছবি, ব্যক্তিগত তথ্য, শিক্ষা, অভিজ্ঞতা, দক্ষতা, রেফারেন্স
-- ফ্রেশার ও অভিজ্ঞদের ফরম্যাট গাইডলাইন
-- একই ফরম্যাটে অনলাইনে সিভি তৈরি করে PDF ডাউনলোড
-- মোবাইলে সহজে পড়া যায়
+## সাধারণ প্রশ্ন
 
-## How to use / কীভাবে ব্যবহার করবেন
+**Fresher-এর সিভি কত পৃষ্ঠা হবে?**
+সাধারণত এক পৃষ্ঠাতেই শিক্ষা, skills ও project সুন্দরভাবে রাখা যায়।
 
-1. Open the CV format page above. / উপরের সিভি ফরম্যাট পেজ খুলুন।
-2. Choose Bangla or English format. / বাংলা বা ইংরেজি ফরম্যাট বেছে নিন।
-3. Follow the section order in your CV. / আপনার সিভিতে সেকশনের ক্রম অনুসরণ করুন।
-4. Build and download your CV as PDF on Easy CV BD. / Easy CV BD-তে সিভি তৈরি করে PDF ডাউনলোড করুন।
+**Format বেছে CV বানাব কোথায়?**
+[Resume Maker](https://easycvbd.com/resume), [Normal CV Maker](https://easycvbd.com/normal_cv.php) বা [বাংলা সিভি মেকার](https://easycvbd.com/bangla_cv.php) — পছন্দের format অনুযায়ী শুরু করুন, শেষে [ATS Checker](https://easycvbd.com/tools/ats-checker.php) দিয়ে যাচাই করুন।
 
-## Screenshot / স্ক্রিনশট
+---
 
-Screenshot placeholder: format examples are on the live page above. No screenshot file or source code is included here.
-
-স্ক্রিনশট প্লেসহোল্ডার: ফরম্যাটের উদাহরণ উপরের লাইভ পেজে আছে। এখানে কোনো স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## Keywords / কিওয়ার্ড
-
-cv format bangladesh, professional cv format bd, cv format bangla, resume format bangladesh, সিভি ফরম্যাট বাংলাদেশ, প্রফেশনাল সিভি ফরম্যাট, জীবন বৃত্তান্ত ফরম্যাট, সিভি নমুনা, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**What is the standard CV format in Bangladesh?** Personal info with photo, career objective, education, experience, skills and references — in Bangla or English depending on the job.
-
-**Bangla or English CV?** Government and local jobs often prefer Bangla জীবন বৃত্তান্ত; corporate jobs usually prefer English.
-
-**Can I make the CV online?** Yes, build it on Easy CV BD and download a PDF.
-
-**Source code in this repo?** No, demo/SEO guide only.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**বাংলাদেশে স্ট্যান্ডার্ড সিভি ফরম্যাট কী?** ছবিসহ ব্যক্তিগত তথ্য, ক্যারিয়ার অবজেক্টিভ, শিক্ষা, অভিজ্ঞতা, দক্ষতা ও রেফারেন্স — চাকরি অনুযায়ী বাংলা বা ইংরেজিতে।
-
-**বাংলা নাকি ইংরেজি সিভি?** সরকারি ও স্থানীয় চাকরিতে প্রায়ই বাংলা জীবন বৃত্তান্ত, কর্পোরেট চাকরিতে সাধারণত ইংরেজি পছন্দ করা হয়।
-
-**অনলাইনে সিভি তৈরি করা যাবে কি?** হ্যাঁ, Easy CV BD-তে তৈরি করে PDF ডাউনলোড করুন।
-
-**এই রিপোতে সোর্স কোড আছে কি?** না, শুধু ডেমো/SEO গাইড।
+*Easy CV BD — CV format, resume ও career tools: [easycvbd.com](https://easycvbd.com/)*
